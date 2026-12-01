@@ -1,0 +1,66 @@
+2 O N E|Notification on special courts for persons with disabilities|Disability rights; not child-specific
+2 S R H|Jharkhand State Divyangjan Development Fund Rules 2021|Disability welfare fund
+2 S R H|Jharkhand Rights of Persons with Disabilities Rules 2018|Disability rights rules
+1 S N H|District-level committee for persons with disabilities|Disability administration
+5 CM N H|Child marriage: appointment of child marriage prohibition officers|Officers under the Prohibition of Child Marriage Act
+4 JJ R H|Jharkhand Juvenile Justice Fund|Juvenile Justice fund and how to claim from it
+5 CP A E|Jharkhand State Commission for Protection of Child Rights|State child rights commission
+3 N GO H|Supplementary Nutrition Programme and Scheme for Adolescent Girls under Mission Saksham Anganwadi and Poshan 2.0|Nutrition for children and adolescent girls
+1 S GO H|Change to blanket specifications under the state blanket and clothing scheme|Welfare distribution
+2 N GO H|Take-home ration for beneficiaries under the Supplementary Nutrition Programme|ICDS nutrition
+1 N GO H|Administrative expenses for anganwadi services under Poshan 2.0|ICDS finance
+2 N GO H|50 anganwadi centres in tribal-majority areas under DAJGUA|Anganwadi expansion in tribal areas
+2 N GO H|Anganwadi centres for Particularly Vulnerable Tribal Groups under PM-JANMAN|Anganwadi expansion for vulnerable tribal groups
+2 N GO H|Take-home ration for beneficiaries under the Supplementary Nutrition Programme|ICDS nutrition
+3 N GO H|Implementing the Scheme for Adolescent Girls under Poshan 2.0|Adolescent girls' nutrition
+2 S GO H|Revised guidelines for the Mukhyamantri Kanyadan Yojana|Marriage grant; may set an age condition
+2 N GO H|Supplementary nutrition for children aged 3 to 6 under Umbrella ICDS|Child nutrition
+2 N GO H|Supplementary nutrition for children aged 3 to 6 under Umbrella ICDS|Child nutrition
+2 N GO H|Anganwadi centres for Particularly Vulnerable Tribal Groups under PM-JANMAN|Anganwadi expansion for vulnerable tribal groups
+1 N GO H|Anganwadi building construction scheme, 2,500 centres by 2025-26|Infrastructure
+1 N GO H|Upgrading 2,551 mini anganwadi centres to regular centres under Poshan 2.0|ICDS infrastructure
+2 N GO H|Anganwadi Chalo Abhiyan, 2023-24|Anganwadi enrolment drive
+2 H GO H|Maternity kits for pregnant women|Maternal health
+2 S GO H|State widow remarriage incentive scheme, 2023-24|Women's welfare
+3 E GO H|Savitribai Phule Kishori Samriddhi Yojana for girls admitted under the Right to Education Act|Girls' education incentive; discourages early marriage
+1 N GO H|Upgrading 2,551 mini anganwadi centres to regular centres under Poshan 2.0|ICDS infrastructure
+1 A GO H|Reinstatement of additional anganwadi workers (Poshan Sakhi), resolution 2103|Staffing
+1 N GO H|Anganwadi building construction through MGNREGA convergence|Infrastructure
+1 N GO H|Anganwadi building construction, maintenance and upgrade|Infrastructure
+1 A GO H|Reinstatement of former additional anganwadi workers (Poshan Sakhi)|Staffing
+2 S GO H|Mukhyamantri Maiyan Samman Yojana for women aged 18 and over|Women's cash transfer
+2 S GO H|Resolution implementing the Mukhyamantri Maiyan Samman Yojana|Women's cash transfer
+1 N GO H|Gas cylinders for hot cooked meals at anganwadi centres|ICDS logistics
+2 N GO H|Anganwadi centres for Particularly Vulnerable Tribal Groups under PM-JANMAN|Anganwadi expansion for vulnerable tribal groups
+1 N GO H|Publishing the Jharkhand Badi monthly magazine for anganwadi centres|Publication
+3 H GO H|Sanitary pad supply for women and adolescent girls|Menstrual health
+2 S GO H|Mukhyamantri Bahan Beti Mai-Kui Swavalamban Protsahan Yojana|Women's self-employment
+1 S GO H|Amended guidelines for the Indira Gandhi National Pension Scheme|Pensions
+1 A RT H|Postings of 17 newly appointed women supervisors|Staff postings
+1 A RT H|Certificate verification for recommended women supervisor candidates|Staff recruitment
+1 A RT E|Candidates recommended for Child Development Project Officer|Staff recruitment
+3 N N H|Scheme for Adolescent Girls in the state|Adolescent girls' scheme
+1 A N H|MACP benefits for child development project officers|Staff benefits
+2 E N H|Proposed facilities for blind and deaf-mute students|Education for children with disabilities
+1 A RT E|Recruitment of a state coordinator under the UDID project|Staff recruitment
+3 JJ NO E|Interview schedule for social worker members under notification 942 of 27-03-2025|Appointments to child protection bodies
+1 A RT H|Seniority list of child development project officers|Staff seniority list
+1 A RT H|Provisional seniority list of child development project officers (letter 1104, 09-04-2025)|Staff seniority list
+3 JJ NO E|Applications for vacant positions on Juvenile Justice Boards and Child Welfare Committees|Appointments to JJ bodies
+1 A RT H|Final seniority list of assistant directors, social security|Staff seniority list
+1 S O H|Registered NGOs under the Rights of Persons with Disabilities Act 2016|Disability NGO list
+2 S FM H|Revised application form for the Mukhyamantri Maiyan Samman Yojana|Women's cash transfer form
+1 A RT H|Assistant directors, social security|Staff list
+4 W O E|Details of One Stop Centres in Jharkhand|Support centres for women facing violence
+3 CP O E|List of drugs named by NCPCR, New Delhi|NCPCR drug list, likely on child drug abuse
+1 A R H|Jharkhand child development service non-gazetted staff recruitment and service rules 2006|Staff service rules
+1 A R H|Assistant director, social security service departmental exam rules 2017|Staff exam rules
+1 A R H|Jharkhand social security service (amendment) rules 2016|Staff service rules
+1 A R H|Jharkhand child development project officer service rules 2018|Staff service rules
+4 W L H|Misc. Application 1998 of 2026 in Suo Moto W.P. (Cr.) 1/2025: gender sensitivity in writing judgments|Court direction on judgments in gender cases
+4 W O E|POSH Act district nodal officers, Jharkhand|Sexual harassment law contacts
+3 E GO H|Resolution: Savitribai Phule Kishori Samriddhi Yojana|Girls' education incentive; discourages early marriage
+1 S SG H|Indira Gandhi National Disability Pension Scheme|Pensions
+1 S GO H|Revolving fund for centrally sponsored pension schemes under NSAP|Pensions
+2 H GO H|Halfway homes for recovered persons with mental illness|Mental health rehabilitation
+2 S SG H|Jharkhand Mukhyamantri Maiyan Samman Yojana|Women's cash transfer
